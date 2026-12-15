@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="diag-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" preserveAspectRatio="xMidYMid meet" data-vw="1400" data-vh="920" role="img" aria-label="Context Diagram ระบบแจ้งซ่อมบำรุงออนไลน์">
+  <defs>
+    <style>text{font-family:'Prompt','Noto Sans Thai','Segoe UI',sans-serif}.mono{font-family:'JetBrains Mono',Consolas,monospace}</style>
+    <filter id="contextdiagram-sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="contextdiagram-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="contextdiagram-arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="contextdiagram-arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="contextdiagram-arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="contextdiagram-arr-o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="contextdiagram-tri" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 10 6 L 1 11 z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="920" fill="#ffffff"/>
+  
+  <text x="700" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Context Diagram (DFD Level 0) — ระบบแจ้งซ่อมบำรุงออนไลน์</text>
+<text x="700" y="76" text-anchor="middle" font-size="16" fill="#64748b">ศูนย์แจ้งซ่อมบำรุง อุทยานวิทยาศาสตร์ ม.อ. (PSU Science Park)</text>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="530" y="388" width="340" height="144" rx="28" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.6"/>
+    <line x1="530" y1="436" x2="870" y2="436" stroke="#93C5FD" stroke-width="1.6"/>
+    <text x="700" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">0</text>
+    <text x="700" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">ระบบแจ้งซ่อมบำรุงออนไลน์</text>
+    <text x="700" y="504" text-anchor="middle" font-size="17" fill="#475569">PSU Science Park Maintenance System</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="44" y="130" width="196" height="76" rx="14" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2.2"/>
+    <text x="142" y="164" text-anchor="middle" font-size="17" font-weight="700" fill="#713F12">ผู้แจ้งซ่อม</text>
+    <text x="142" y="185" text-anchor="middle" font-size="16" fill="#64748b">บุคลากร / ผู้ประกอบการ</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="44" y="340" width="196" height="76" rx="14" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2.2"/>
+    <text x="142" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#713F12">ช่างซ่อมบำรุง</text>
+    <text x="142" y="395" text-anchor="middle" font-size="16" fill="#64748b">ทีมช่างหน้างาน</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="44" y="545" width="196" height="76" rx="14" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2.2"/>
+    <text x="142" y="579" text-anchor="middle" font-size="17" font-weight="700" fill="#713F12">หัวหน้างาน</text>
+    <text x="142" y="600" text-anchor="middle" font-size="16" fill="#64748b">ควบคุม &amp; จัดสรรงาน</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="44" y="750" width="196" height="76" rx="14" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2.2"/>
+    <text x="142" y="784" text-anchor="middle" font-size="17" font-weight="700" fill="#713F12">ผู้ดูแลระบบ</text>
+    <text x="142" y="805" text-anchor="middle" font-size="16" fill="#64748b">Admin &amp; Master Data</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="1148" y="200" width="208" height="76" rx="14" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.2"/>
+    <text x="1252" y="234" text-anchor="middle" font-size="17" font-weight="700" fill="#0C4A6E">Telegram Bot API</text>
+    <text x="1252" y="255" text-anchor="middle" font-size="16" fill="#64748b">กลุ่มช่าง / DM / ปุ่มรับงาน</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="1148" y="422" width="208" height="76" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.2"/>
+    <text x="1252" y="456" text-anchor="middle" font-size="17" font-weight="700" fill="#14532D">LINE Platform API</text>
+    <text x="1252" y="477" text-anchor="middle" font-size="16" fill="#64748b">LINE Login &amp; Messaging</text>
+  </g>
+<g filter="url(#contextdiagram-sh)">
+    <rect x="1148" y="644" width="208" height="76" rx="14" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.2"/>
+    <text x="1252" y="678" text-anchor="middle" font-size="17" font-weight="700" fill="#831843">Web Push &amp; Email</text>
+    <text x="1252" y="699" text-anchor="middle" font-size="16" fill="#64748b">แจ้งเตือนเบราว์เซอร์ &amp; SMTP</text>
+  </g>
+<path d="M 240 152 C 420 120, 560 220, 635 388" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#contextdiagram-arr-b)"/>
+<g>
+      <rect x="260.5" y="126" width="309" height="68" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="415" y="142" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ข้อมูลแจ้งซ่อมและรูปถ่าย (≤3 รูป)</text><text x="415" y="162" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• คำขอติดตามสถานะ / ยืนยันผลซ่อม</text><text x="415" y="182" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• คำขอรับแจ้งเตือนและเชื่อม LINE</text>
+    </g>
+<path d="M 595 388 C 510 270, 390 250, 240 188" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="266.9" y="250" width="276.2" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="405" y="266" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ใบรับแจ้งซ่อม &amp; เลขที่ใบงาน</text><text x="405" y="286" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• สถานะ ไทม์ไลน์ &amp; ตารางนัดซ่อม</text>
+    </g>
+<path d="M 240 364 C 370 350, 440 375, 530 426" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#contextdiagram-arr-b)"/>
+<g>
+      <rect x="251" y="336" width="268" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="385" y="352" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ข้อมูลสมัครและเข้าสู่ระบบ</text><text x="385" y="372" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• คำสั่งรับงานและอัปเดตงานซ่อม</text>
+    </g>
+<path d="M 530 456 C 430 462, 350 442, 240 398" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="246" y="422" width="268" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="380" y="438" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ผลการยืนยันตัวตน</text><text x="380" y="458" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• รายการใบงานและสถานะการยืนยัน</text>
+    </g>
+<path d="M 240 568 C 360 562, 445 535, 530 486" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#contextdiagram-arr-b)"/>
+<g>
+      <rect x="209.10000000000002" y="512" width="341.79999999999995" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="380" y="528" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• มอบหมายช่าง (หลายคน/โยกงาน) &amp; นัดหมาย</text><text x="380" y="548" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ข้อมูลงานผู้รับเหมา &amp; คำขอรายงาน</text>
+    </g>
+<path d="M 565 532 C 470 618, 360 632, 240 604" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="261" y="596" width="268" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="395" y="612" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• แดชบอร์ด SLA กราฟ และภาระงาน</text><text x="395" y="632" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ใบสั่งงานและส่งออกไฟล์ CSV</text>
+    </g>
+<path d="M 240 770 C 420 740, 550 650, 625 532" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#contextdiagram-arr-b)"/>
+<g>
+      <rect x="240.4" y="694" width="399.2" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="440" y="710" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• อนุมัติบัญชีเจ้าหน้าที่ &amp; ข้อมูล Master Data</text><text x="440" y="730" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• ตั้งค่าฟอร์ม, Telegram Routing &amp; LINE</text>
+    </g>
+<path d="M 665 532 C 610 735, 470 848, 240 806" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="294.1" y="806" width="341.79999999999995" height="48" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="465" y="822" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• รายการบัญชีเจ้าหน้าที่ &amp; ผลการตั้งค่า</text><text x="465" y="842" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">• รายงานวิเคราะห์สถิติและงบประมาณ</text>
+    </g>
+<path d="M 825 388 C 910 278, 1020 238, 1148 224" fill="none" stroke="#0284C7" stroke-width="2" marker-end="url(#contextdiagram-arr-b)"/>
+<g>
+      <rect x="824.1" y="236" width="341.79999999999995" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="995" y="252" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">การ์ดแจ้งเตือนใบงาน (แยกกลุ่ม/รายบุคคล)</text>
+    </g>
+<path d="M 1148 258 C 1035 292, 950 356, 870 422" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="860.5" y="322" width="309" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="1015" y="338" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">Webhook คำสั่งรับงาน &amp; เปลี่ยนสถานะ</text>
+    </g>
+<path d="M 870 448 L 1148 448" fill="none" stroke="#16A34A" stroke-width="2" marker-end="url(#contextdiagram-arr-g)"/>
+<g>
+      <rect x="858.6" y="420" width="300.79999999999995" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="1009" y="436" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">ข้อความแจ้งเตือนสถานะ &amp; วันนัดหมาย</text>
+    </g>
+<path d="M 1148 476 L 870 476" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="854.5" y="480" width="309" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="1009" y="496" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">LINE User ID &amp; Webhook ยืนยันผลซ่อม</text>
+    </g>
+<path d="M 870 500 C 960 558, 1045 612, 1148 666" fill="none" stroke="#DB2777" stroke-width="2" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="876.9" y="568" width="276.2" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="1015" y="584" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">Web Push &amp; อีเมลยืนยันผ่าน SMTP</text>
+    </g>
+<path d="M 1148 696 C 1020 688, 905 628, 825 532" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#contextdiagram-arr)"/>
+<g>
+      <rect x="840.5" y="662" width="309" height="28" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="995" y="678" text-anchor="middle" font-size="16.5" font-weight="500" fill="#1e293b">ผลการส่งแจ้งเตือน (Delivery Status)</text>
+    </g>
+
+</svg>

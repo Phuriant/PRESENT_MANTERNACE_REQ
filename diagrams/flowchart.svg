@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="diag-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1040" preserveAspectRatio="xMidYMid meet" data-vw="1480" data-vh="1040" role="img" aria-label="Flowchart ระบบแจ้งซ่อมบำรุงออนไลน์">
+  <defs>
+    <style>text{font-family:'Prompt','Noto Sans Thai','Segoe UI',sans-serif}.mono{font-family:'JetBrains Mono',Consolas,monospace}</style>
+    <filter id="flowchart-sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="flowchart-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="flowchart-arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="flowchart-arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="flowchart-arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="flowchart-arr-o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="flowchart-tri" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 10 6 L 1 11 z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1480" height="1040" fill="#ffffff"/>
+  
+  <text x="740" y="42" text-anchor="middle" font-size="25" font-weight="700" fill="#0f172a">Flowchart — ขั้นตอนการทำงานระบบแจ้งซ่อมบำรุงออนไลน์ (Swimlane)</text>
+<text x="740" y="66" text-anchor="middle" font-size="15.5" fill="#64748b">แสดงลำดับการทำงานตั้งแต่การแจ้งซ่อม ตรวจสอบข้อมูล มอบหมาย/ดำเนินการซ่อม จนถึงการยืนยันผลและการเปิดงานซ้ำอัตโนมัติ</text>
+<rect x="24" y="84" width="310" height="878" fill="#F5F3FF" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="24" y="84" width="310" height="42" fill="#4F46E5"/>
+<text x="179" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1. ผู้แจ้งซ่อม (Requester)</text>
+<rect x="334" y="84" width="430" height="878" fill="#F0FDFA" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="334" y="84" width="430" height="42" fill="#0D9488"/>
+<text x="549" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2. ระบบหลังบ้าน (Web / API / ฐานข้อมูล)</text>
+<rect x="764" y="84" width="370" height="878" fill="#FFFBEB" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="764" y="84" width="370" height="42" fill="#D97706"/>
+<text x="949" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3. หัวหน้างาน &amp; ทีมช่างซ่อมบำรุง</text>
+<rect x="1134" y="84" width="322" height="878" fill="#EFF6FF" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1134" y="84" width="322" height="42" fill="#2563EB"/>
+<text x="1295" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4. ระบบแจ้งเตือนภายนอก</text>
+<line x1="24" y1="362" x2="1456" y2="362" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="1152" y="350" width="292" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1298" y="366" text-anchor="middle" font-size="15.5" font-weight="600" fill="#475569">ระยะที่ 2 · รับงาน มอบหมาย และนัดหมาย</text>
+<line x1="24" y1="666" x2="1456" y2="666" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="1152" y="654" width="292" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1298" y="670" text-anchor="middle" font-size="15.5" font-weight="600" fill="#475569">ระยะที่ 3 · ปิดงาน ยืนยันผล และ Auto-Reopen</text>
+<g filter="url(#flowchart-sh)">
+    <rect x="116" y="141" width="124" height="38" rx="19" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+    <text x="178" y="165" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">เริ่มต้น</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="72,206 298,206 284,258 58,258" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="178" y="228" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">กรอกฟอร์มแจ้งซ่อม + ยืนยัน PDPA</text><text x="178" y="245" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">แนบรูปอาการเสีย (≤ 3 รูป)</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="80,293 290,293 276,339 66,339" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="178" y="312" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">แสดงใบรับเรื่อง &amp; เลขใบงาน</text><text x="178" y="329" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">พร้อมลิงก์ติดตาม /track</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="474,144 572,174 474,204 376,174" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+    <text x="474" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">ตรวจ Rate Limit · Zod</text><text x="474" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">รูปภาพ &amp; กันส่งซ้ำ?</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="368" y="232" width="212" height="48" rx="9" fill="#ffffff" stroke="#0D9488" stroke-width="1.8"/>
+    <text x="474" y="252" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">สร้างใบงาน (Advisory Lock)</text><text x="474" y="269" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ออกเลข ticket_no + เก็บรูป</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <path d="M 610 238 L 610 274 A 64 8 0 0 0 738 274 L 738 238 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.7"/>
+    <ellipse cx="674" cy="238" rx="64" ry="8" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.7"/>
+    <text x="674" y="264" text-anchor="middle" font-size="15.5" font-weight="700" fill="#4C1D95">PostgreSQL</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="368" y="304" width="212" height="44" rx="9" fill="#ffffff" stroke="#0D9488" stroke-width="1.8"/>
+    <text x="474" y="322" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">คำนวณกลุ่มช่าง (Routing)</text><text x="474" y="339" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">&amp; สร้างคิว Outbox</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,230 1419,230 1405,282 1171,282" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="1295" y="252" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ส่งใบรับเรื่องผู้แจ้งซ่อม</text><text x="1295" y="269" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">(เว็บ · อีเมล SMTP · LINE)</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,301 1419,301 1405,351 1171,351" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="1295" y="322" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ส่งการ์ดใบงานเข้ากลุ่มช่าง</text><text x="1295" y="339" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">Telegram แยกอาคาร/ประเภท</text>
+  </g>
+<line x1="178" y1="179" x2="178" y2="206" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 294 232 L 352 232 L 352 174 L 376 174" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 474 144 L 474 134 L 260 134 L 260 206" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#flowchart-arr-r)"/>
+<text x="366" y="130" text-anchor="middle" font-size="15.5" font-weight="700" fill="#E11D48">ไม่ผ่าน → แจ้งแก้ไข</text>
+<line x1="474" y1="204" x2="474" y2="232" stroke="#059669" stroke-width="1.7" marker-end="url(#flowchart-arr-g)"/>
+<text x="498" y="222" font-size="15.5" font-weight="700" fill="#059669">ผ่าน</text>
+<line x1="580" y1="256" x2="610" y2="256" stroke="#7C3AED" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<line x1="474" y1="280" x2="474" y2="304" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 368 326 L 284 326" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 580 326 L 1178 326" fill="none" stroke="#2563EB" stroke-width="1.7" marker-end="url(#flowchart-arr-b)"/>
+<path d="M 738 256 L 1178 256" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#flowchart-arr-b)"/>
+<g filter="url(#flowchart-sh)">
+    <rect x="810" y="387" width="276" height="50" rx="9" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+    <text x="948" y="408" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ช่างกดรับงานบน Telegram หรือเว็บ</text><text x="948" y="425" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">/ หัวหน้างานมอบหมายช่างหลายคน &amp; โยกงาน</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="810" y="468" width="276" height="48" rx="9" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+    <text x="948" y="488" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">กำหนดวันนัดหมายเข้าซ่อม</text><text x="948" y="505" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">และดำเนินการซ่อมหน้างาน</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="948,547 1058,578 948,609 838,578" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+    <text x="948" y="574" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">อัปเดตสถานะงาน</text><text x="948" y="590" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">(รอวัสดุ / ผู้รับเหมา / เสร็จ)?</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="390" y="419" width="240" height="50" rx="9" fill="#ffffff" stroke="#0D9488" stroke-width="1.8"/>
+    <text x="510" y="440" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ล็อกใบงาน (SELECT … FOR UPDATE)</text><text x="510" y="457" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">บันทึกประวัติ &amp; สร้างคิว Outbox ใน Tx เดียว</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <path d="M 426 518 L 426 554 A 84 8 0 0 0 594 554 L 594 518 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.7"/>
+    <ellipse cx="510" cy="518" rx="84" ry="8" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.7"/>
+    <text x="510" y="544" text-anchor="middle" font-size="15.5" font-weight="700" fill="#4C1D95">Status Logs &amp; Outbox</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="390" y="594" width="240" height="44" rx="9" fill="#ffffff" stroke="#0D9488" stroke-width="1.8"/>
+    <text x="510" y="612" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">Notification Worker ทำงานทันที</text><text x="510" y="629" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">กระจายส่ง + Retry อัตโนมัติ</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,419 1419,419 1405,469 1171,469" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="1295" y="440" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ส่ง DM แจ้งทีมช่างที่ได้รับงาน</text><text x="1295" y="457" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">&amp; ซิงก์การ์ด Telegram ทุกห้อง</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,590 1419,590 1405,642 1171,642" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="1295" y="612" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">แจ้งเตือนสถานะ &amp; วันนัดหมาย</text><text x="1295" y="629" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ถึงผู้แจ้ง (Web Push · LINE · Email)</text>
+  </g>
+<path d="M 1295 351 L 1295 376 L 948 376 L 948 387" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<line x1="948" y1="437" x2="948" y2="468" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<line x1="948" y1="516" x2="948" y2="547" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 810 412 L 690 412 L 690 444 L 630 444" fill="none" stroke="#D97706" stroke-width="1.7" marker-end="url(#flowchart-arr-o)"/>
+<path d="M 838 578 L 690 578 L 690 444 L 630 444" fill="none" stroke="#D97706" stroke-width="1.7" marker-end="url(#flowchart-arr-o)"/>
+<line x1="510" y1="469" x2="510" y2="510" stroke="#7C3AED" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<line x1="510" y1="562" x2="510" y2="594" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<path d="M 630 616 L 1178 616" fill="none" stroke="#2563EB" stroke-width="1.7" marker-end="url(#flowchart-arr-b)"/>
+<path d="M 1086 412 L 1138 412 L 1138 444 L 1178 444" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#flowchart-arr-b)"/>
+<g filter="url(#flowchart-sh)">
+    <polygon points="72,702 298,702 284,754 58,754" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.7"/>
+    <text x="178" y="724" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ผู้แจ้งกดยืนยันผลซ่อม</text><text x="178" y="741" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ผ่านหน้าเว็บ /track หรือ LINE</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="510,697 617,728 510,759 403,728" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+    <text x="510" y="724" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">ผลการยืนยัน:</text><text x="510" y="740" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">ซ่อมเรียบร้อยหรือไม่?</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="394" y="804" width="232" height="48" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+    <text x="510" y="824" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">บันทึกผลยืนยัน (กันกดซ้ำ)</text><text x="510" y="841" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ปิดใบงานสมบูรณ์ (Completed)</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="814" y="701" width="268" height="54" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+    <text x="948" y="724" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">Auto-Reopen กลับเป็น &quot;กำลังซ่อมแซม&quot;</text><text x="948" y="741" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">บันทึกประวัติ + สร้างคิวด่วน</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,702 1419,702 1405,754 1171,754" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.7"/>
+    <text x="1295" y="724" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">แจ้งเตือนด่วนกลุ่มช่าง &amp; DM ช่าง</text><text x="1295" y="741" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">ให้เข้าตรวจสอบแก้ไขเพิ่มเติม</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <polygon points="1185,804 1419,804 1405,852 1171,852" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.7"/>
+    <text x="1295" y="824" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">แจ้งเตือนช่างว่างานได้รับการยืนยัน</text><text x="1295" y="841" text-anchor="middle" font-size="16.5" font-weight="600" fill="#0f172a">และแสดงผลบนหน้าเว็บของช่าง</text>
+  </g>
+<g filter="url(#flowchart-sh)">
+    <rect x="435" y="897" width="150" height="38" rx="19" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+    <text x="510" y="921" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">สิ้นสุดกระบวนการ</text>
+  </g>
+<path d="M 178 339 L 178 702" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flowchart-arr)"/>
+<line x1="294" y1="728" x2="403" y2="728" stroke="#475569" stroke-width="1.7" marker-end="url(#flowchart-arr)"/>
+<line x1="510" y1="759" x2="510" y2="804" stroke="#059669" stroke-width="2" marker-end="url(#flowchart-arr-g)"/>
+<text x="562" y="786" font-size="16" font-weight="700" fill="#059669">เรียบร้อยดี</text>
+<line x1="510" y1="852" x2="510" y2="897" stroke="#059669" stroke-width="1.8" marker-end="url(#flowchart-arr-g)"/>
+<line x1="626" y1="828" x2="1178" y2="828" stroke="#16A34A" stroke-width="1.7" marker-end="url(#flowchart-arr-g)"/>
+<line x1="617" y1="728" x2="814" y2="728" stroke="#E11D48" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#flowchart-arr-r)"/>
+<text x="716" y="718" text-anchor="middle" font-size="16" font-weight="700" fill="#E11D48">ยังไม่เรียบร้อย</text>
+<line x1="1082" y1="728" x2="1178" y2="728" stroke="#E11D48" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#flowchart-arr-r)"/>
+<path d="M 948 701 L 948 609" fill="none" stroke="#E11D48" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#flowchart-arr-r)"/>
+<text x="1032" y="646" font-size="15.5" font-weight="700" fill="#E11D48">วนกลับเข้าขั้นตอนซ่อม</text>
+<rect x="24" y="974" width="1432" height="48" rx="12" fill="#F8FAFC" stroke="#cbd5e1"/>
+<text x="50" y="1003" font-size="17" font-weight="700" fill="#334155">สัญลักษณ์:</text>
+<rect x="135" y="986" width="54" height="24" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/><text x="200" y="1003" font-size="16.5" fill="#475569">เริ่มต้น / สิ้นสุด</text>
+<polygon points="325,986 382,986 374,1010 317,1010" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/><text x="394" y="1003" font-size="16.5" fill="#475569">รับเข้า / แสดงผล / แจ้งเตือน</text>
+<rect x="595" y="986" width="54" height="24" rx="5" fill="#fff" stroke="#0D9488" stroke-width="1.5"/><text x="660" y="1003" font-size="16.5" fill="#475569">ประมวลผล (Process)</text>
+<polygon points="840,985 872,998 840,1011 808,998" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/><text x="884" y="1003" font-size="16.5" fill="#475569">เงื่อนไขตัดสินใจ</text>
+<ellipse cx="1030" cy="992" rx="22" ry="6" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/><path d="M 1008 992 L 1008 1007 A 22 6 0 0 0 1052 1007 L 1052 992" fill="none" stroke="#7C3AED" stroke-width="1.5"/><text x="1064" y="1003" font-size="16.5" fill="#475569">ฐานข้อมูล</text>
+<line x1="1158" y1="998" x2="1212" y2="998" stroke="#E11D48" stroke-width="2" stroke-dasharray="6 4"/><text x="1224" y="1003" font-size="16.5" fill="#E11D48">เส้นทาง Auto-Reopen / แก้ไข</text>
+
+</svg>

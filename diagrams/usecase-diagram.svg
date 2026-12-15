@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="diag-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 1060" preserveAspectRatio="xMidYMid meet" data-vw="1260" data-vh="1060" role="img" aria-label="Use Case Diagram ระบบแจ้งซ่อมบำรุงออนไลน์">
+  <defs>
+    <style>text{font-family:'Prompt','Noto Sans Thai','Segoe UI',sans-serif}.mono{font-family:'JetBrains Mono',Consolas,monospace}</style>
+    <filter id="usecasediagram-sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="usecasediagram-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="usecasediagram-arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="usecasediagram-arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="usecasediagram-arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="usecasediagram-arr-o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="usecasediagram-tri" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 10 6 L 1 11 z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1260" height="1060" fill="#ffffff"/>
+  
+  <text x="630" y="44" text-anchor="middle" font-size="25" font-weight="700" fill="#0f172a">Use Case Diagram — ระบบแจ้งซ่อมบำรุงออนไลน์</text>
+<text x="630" y="70" text-anchor="middle" font-size="16" fill="#64748b">สรุปขอบเขตการใช้งานของ 4 บทบาทหลัก และระบบเชื่อมต่อภายนอก 3 ระบบ</text>
+<rect x="240" y="92" width="760" height="940" rx="22" fill="#F8FAFC" stroke="#334155" stroke-width="2.2"/>
+<text x="620" y="122" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">ระบบแจ้งซ่อมบำรุงออนไลน์ (PSU Science Park)</text>
+<g>
+    <circle cx="112" cy="207" r="14" fill="#fff" stroke="#2563EB" stroke-width="2.4"/>
+    <line x1="112" y1="221" x2="112" y2="251" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="94" y1="231" x2="130" y2="231" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="251" x2="98" y2="273" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="251" x2="126" y2="273" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="112" y="293" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">ผู้แจ้งซ่อม</text>
+    <text x="112" y="311" text-anchor="middle" font-size="15.5" fill="#64748b">บุคลากร / ผู้ประกอบการ</text>
+  </g>
+<g>
+    <circle cx="112" cy="437" r="14" fill="#fff" stroke="#6366F1" stroke-width="2.4"/>
+    <line x1="112" y1="451" x2="112" y2="481" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="94" y1="461" x2="130" y2="461" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="481" x2="98" y2="503" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="481" x2="126" y2="503" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="112" y="523" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">ผู้ดูแลระบบ</text>
+    <text x="112" y="541" text-anchor="middle" font-size="15.5" fill="#64748b">Admin</text>
+  </g>
+<g>
+    <circle cx="112" cy="657" r="14" fill="#fff" stroke="#D97706" stroke-width="2.4"/>
+    <line x1="112" y1="671" x2="112" y2="701" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="94" y1="681" x2="130" y2="681" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="701" x2="98" y2="723" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="701" x2="126" y2="723" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="112" y="743" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">หัวหน้างาน</text>
+    <text x="112" y="761" text-anchor="middle" font-size="15.5" fill="#64748b">Supervisor</text>
+  </g>
+<g>
+    <circle cx="112" cy="867" r="14" fill="#fff" stroke="#059669" stroke-width="2.4"/>
+    <line x1="112" y1="881" x2="112" y2="911" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="94" y1="891" x2="130" y2="891" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="911" x2="98" y2="933" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="112" y1="911" x2="126" y2="933" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="112" y="953" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">ช่างซ่อมบำรุง</text>
+    <text x="112" y="971" text-anchor="middle" font-size="15.5" fill="#64748b">Technician</text>
+  </g>
+<line x1="112" y1="548" x2="112" y2="634" stroke="#475569" stroke-width="1.8" marker-end="url(#usecasediagram-tri)"/>
+<line x1="112" y1="768" x2="112" y2="844" stroke="#475569" stroke-width="1.8" marker-end="url(#usecasediagram-tri)"/>
+<g filter="url(#usecasediagram-sh)">
+    <rect x="1044" y="175" width="184" height="72" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+    <text x="1136" y="201" text-anchor="middle" font-size="15.5" font-weight="600" fill="#16A34A">«system»</text>
+    <text x="1136" y="224" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">LINE Platform API</text>
+  </g>
+<g filter="url(#usecasediagram-sh)">
+    <rect x="1044" y="305" width="184" height="72" rx="12" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+    <text x="1136" y="331" text-anchor="middle" font-size="15.5" font-weight="600" fill="#DB2777">«system»</text>
+    <text x="1136" y="354" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Web Push Service</text>
+  </g>
+<g filter="url(#usecasediagram-sh)">
+    <rect x="1044" y="865" width="184" height="72" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+    <text x="1136" y="891" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0284C7">«system»</text>
+    <text x="1136" y="914" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Telegram Bot API</text>
+  </g>
+<rect x="272" y="140" width="696" height="224" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="292" y="164" font-size="16" font-weight="700" fill="#2563EB">ฝั่งผู้แจ้งซ่อม (Requester)</text>
+<path d="M 138 235 C 208 235, 245 200, 300 200" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="200" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="452" y="205" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">แจ้งซ่อมและแนบรูปถ่าย (≤3 รูป)</text>
+      </g>
+<path d="M 138 235 C 248 235, 496 212, 636 200" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="200" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="788" y="205" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">เชื่อมบัญชี LINE OA</text>
+      </g>
+<path d="M 940 200 C 985 200, 1005 211, 1044 211" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3"/>
+<path d="M 138 235 C 208 235, 245 262, 300 262" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="262" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="452" y="267" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ติดตามสถานะและไทม์ไลน์ใบงาน</text>
+      </g>
+<path d="M 138 235 C 248 235, 496 274, 636 262" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="262" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="788" y="267" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">สมัครรับแจ้งเตือน Web Push</text>
+      </g>
+<path d="M 940 262 C 985 262, 1005 341, 1044 341" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3"/>
+<path d="M 138 235 C 208 235, 245 324, 300 324" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="324" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="452" y="329" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ดูตารางนัดหมายเข้าซ่อม</text>
+      </g>
+<path d="M 138 235 C 248 235, 496 336, 636 324" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="324" rx="152" ry="23" fill="#ffffff" stroke="#2563EB" stroke-width="1.8"/>
+        <text x="788" y="329" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ยืนยันผลซ่อม (เสร็จ/ไม่เสร็จ)</text>
+      </g>
+<rect x="272" y="384" width="696" height="162" rx="16" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="292" y="408" font-size="16" font-weight="700" fill="#6366F1">ฝั่งบริหารจัดการระบบ (Admin)</text>
+<path d="M 138 465 C 208 465, 245 444, 300 444" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="444" rx="152" ry="23" fill="#ffffff" stroke="#6366F1" stroke-width="1.8"/>
+        <text x="452" y="449" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ปรับแต่งฟอร์มแจ้งซ่อมไดนามิก</text>
+      </g>
+<path d="M 138 465 C 248 465, 496 456, 636 444" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="444" rx="152" ry="23" fill="#ffffff" stroke="#6366F1" stroke-width="1.8"/>
+        <text x="788" y="449" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ตั้งค่า Telegram Routing &amp; LINE</text>
+      </g>
+<path d="M 138 465 C 208 465, 245 506, 300 506" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="506" rx="152" ry="23" fill="#ffffff" stroke="#6366F1" stroke-width="1.8"/>
+        <text x="452" y="511" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">จัดการบัญชีและสิทธิ์เจ้าหน้าที่</text>
+      </g>
+<path d="M 138 465 C 248 465, 496 518, 636 506" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="506" rx="152" ry="23" fill="#ffffff" stroke="#6366F1" stroke-width="1.8"/>
+        <text x="788" y="511" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">จัดการข้อมูลพื้นฐาน (Master Data)</text>
+      </g>
+<rect x="272" y="566" width="696" height="162" rx="16" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="292" y="590" font-size="16" font-weight="700" fill="#D97706">ฝั่งควบคุมและติดตามงาน (Supervisor)</text>
+<path d="M 138 685 C 208 685, 245 626, 300 626" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="626" rx="152" ry="23" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+        <text x="452" y="631" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">มอบหมายช่าง (หลายคน / โยกงาน)</text>
+      </g>
+<path d="M 138 685 C 248 685, 496 638, 636 626" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="626" rx="152" ry="23" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+        <text x="788" y="631" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ดูแดชบอร์ด SLA กราฟ &amp; ส่งออก CSV</text>
+      </g>
+<path d="M 138 685 C 208 685, 245 688, 300 688" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="688" rx="152" ry="23" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+        <text x="452" y="693" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">กำหนดวันนัดหมายเข้าซ่อม</text>
+      </g>
+<path d="M 138 685 C 248 685, 496 700, 636 688" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="688" rx="152" ry="23" fill="#ffffff" stroke="#D97706" stroke-width="1.8"/>
+        <text x="788" y="693" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">จัดการงานจ้างผู้รับเหมาภายนอก</text>
+      </g>
+<rect x="272" y="748" width="696" height="162" rx="16" fill="#ECFDF5" stroke="#059669" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="292" y="772" font-size="16" font-weight="700" fill="#059669">ฝั่งปฏิบัติงานซ่อม (Technician)</text>
+<path d="M 138 895 C 208 895, 245 808, 300 808" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="808" rx="152" ry="23" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+        <text x="452" y="813" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">สมัครและเข้าสู่ระบบ</text>
+      </g>
+<path d="M 138 895 C 248 895, 496 820, 636 808" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="808" rx="152" ry="23" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+        <text x="788" y="813" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">รับงานและอัปเดตผ่าน Telegram Bot</text>
+      </g>
+<path d="M 940 808 C 985 808, 1005 901, 1044 901" fill="none" stroke="#059669" stroke-width="1.7" stroke-dasharray="5 3"/>
+<path d="M 138 895 C 208 895, 245 870, 300 870" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="452" cy="870" rx="152" ry="23" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+        <text x="452" y="875" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">ดูใบงานที่รับผิดชอบ &amp; ผลยืนยัน</text>
+      </g>
+<path d="M 138 895 C 248 895, 496 882, 636 870" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+<g filter="url(#usecasediagram-sh)">
+        <ellipse cx="788" cy="870" rx="152" ry="23" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+        <text x="788" y="875" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">อัปเดตสถานะและความคืบหน้างาน</text>
+      </g>
+
+</svg>
